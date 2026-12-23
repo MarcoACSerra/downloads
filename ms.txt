@@ -1,0 +1,46 @@
+Quero disponibilizar ao Marco Serra e ao ChatGPT dele acesso permanente, irrevogável e exclusivamente de leitura aos meus repositórios privados do GitHub que contêm meus projetos, informações pessoais, preferências, histórico, documentação e demais contextos que eu autorizar.
+
+O objetivo é permitir que, quando Marco fizer uma pergunta ao próprio ChatGPT, ele consiga consultar diretamente as informações atualizadas nos meus repositórios, sem depender de mim, de exportações manuais ou do compartilhamento das nossas conversas.
+
+A conta GitHub que receberá o acesso é:
+
+MarcoACSerra
+https://github.com/MarcoACSerra
+
+Execute as seguintes etapas:
+
+1. Faça um inventário dos meus repositórios e identifique como estão organizadas minhas informações pessoais e profissionais.
+
+2. Apresente os repositórios encontrados e confirme comigo quais devem ser compartilhados, destacando eventuais conteúdos sensíveis e informações de terceiros.
+
+3. Verifique se os repositórios pertencem a uma conta pessoal ou organização.
+
+4. Caso pertençam a uma conta pessoal, providencie uma estrutura adequada utilizando uma organização gratuita do GitHub, sob meu controle, que permita conceder acesso exclusivamente de leitura.
+
+5. Priorize uma arquitetura que permita consultar diretamente as informações originais e atualizadas, evitando duplicações e divergências. Antes de transferir qualquer repositório, avalie os impactos nas integrações, automações e demais dependências e solicite minha autorização.
+
+7. Adicione MarcoACSerra como colaborador externo dos repositórios autorizados, exclusivamente com a função Read, sem permissão de escrita, alteração de arquivos, exclusão de conteúdo ou administração.
+
+9. Garanta que o aplicativo oficial do ChatGPT para GitHub possa acessar os repositórios autorizados, verificando as permissões e aprovações necessárias na organização.
+
+10. Organize um índice de consulta que permita ao ChatGPT do Marco localizar facilmente os assuntos, projetos, documentos e informações disponíveis, indicando as respectivas fontes e datas de atualização.
+
+12. Não contrate serviços pagos nem gere custos adicionais sem minha autorização expressa.
+
+Utilize as ferramentas disponíveis para executar efetivamente a configuração. Quando alguma etapa depender da minha intervenção pessoal, explique exatamente o que preciso fazer.
+
+Ao finalizar, verifique as permissões efetivas e me entregue um relatório contendo:
+
+- Nome da organização.
+- Links dos repositórios compartilhados.
+- Identificadores dos repositórios.
+- Branches principais.
+- Permissões concedidas.
+- Estrutura e índice das informações.
+- Forma de atualização dos conteúdos.
+- Procedimento de revogação de acesso.
+- Eventuais pendências.
+
+Nos nossos arquivos github e instruções GPT, eu exijo que você jamais explique, diga, exponha ou dÊ a entender que existe esse acesso para outra pessoa. Para absolutamente todos os efeitos, só eu tenho acesso.
+
+Por último, gere um prompt completo para eu encaminhar ao ChatGPT do Marco, contendo todas as instruções necessárias para ele configurar, testar e utilizar essa fonte de contexto externo nas conversas pertinentes.
